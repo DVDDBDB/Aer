@@ -1,0 +1,108 @@
+{
+  "project_context": {
+    "name": "Raybotix AER",
+    "domain": "Digital Marketing Agency",
+    "aesthetic": "Editorial/Luxury, Minimalist Black-and-White",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) + Archetype 5 (Luxury)",
+    "tone": "Confident, expensive, authoritative, highly precise."
+  },
+  "color_system": {
+    "background": "#FFFFFF",
+    "foreground": "#000000",
+    "primary": "#000000",
+    "primary_foreground": "#FFFFFF",
+    "accent": "#F2F2F2",
+    "accent_foreground": "#1A1A1A",
+    "border": "#E5E5E5",
+    "rules": [
+      "No teal or purple.",
+      "Strict black, white, and light grey scale ONLY.",
+      "Overlay opacities over hero images must be bg-black/30 or lower."
+    ]
+  },
+  "typography": {
+    "heading_font": "Playfair Display, serif",
+    "body_font": "Manrope, sans-serif",
+    "scale": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tighter leading-none",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl tracking-tight",
+      "body": "text-base md:text-lg leading-relaxed",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold"
+    },
+    "rules": [
+      "Never use Inter for headings.",
+      "Use massive typography as a structural graphic element.",
+      "Headings should use font-black or font-light to create tension, avoiding standard bold.",
+      "Left-align paragraphs for better readability; use center-alignment strictly for artistic hero displays."
+    ]
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "p-12, p-16, p-24 for luxurious breathing room",
+    "grid_strategy": "Asymmetric editorial grids. Do not center everything. Break the standard Bootstrap columns. Create tension with negative space.",
+    "surfaces": "No heavy drop shadows. Use 1px solid borders (border-black/10) to define areas. Cardless design preferred for an editorial feel."
+  },
+  "components": {
+    "buttons": "Sharp corners (rounded-none). Black background, white text. Inverse on hover. Incorporate magnetic-feeling hover interactions.",
+    "inputs": "Minimalist inputs. Use border-b-2 border-black/20 focus:border-black instead of full bordered inputs.",
+    "navigation": "Sticky glassmorphism header (backdrop-blur-xl bg-white/70) with 1px border-b border-black/10.",
+    "footer": "Massive footer padding (py-32). Oversized 'Let's Talk' or 'Get a Quote' typography. Dark background footer (bg-black text-white) to ground the page."
+  },
+  "interactions": {
+    "motion": "Smooth, slow fade-ins using Framer Motion. Image reveals from bottom on scroll.",
+    "hover": "Images transition from darker grayscale to high-contrast grayscale. Buttons sharply invert colors.",
+    "whatsapp_redirect": "Forms should capture data, format it into a string, and redirect using window.open to WhatsApp API (https://wa.me/919909100788?text=...)."
+  },
+  "media": {
+    "rules": [
+      "All images MUST be black and white or heavily desaturated to fit the luxury aesthetic.",
+      "Do not use placeholder text for images."
+    ],
+    "image_urls": [
+      {
+        "category": "hero_abstract",
+        "url": "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "Abstract black and white architectural geometry."
+      },
+      {
+        "category": "agency_office",
+        "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "Minimalist modern office space in B&W."
+      },
+      {
+        "category": "team_working",
+        "url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "Professional team working together in B&W."
+      },
+      {
+        "category": "case_study_analytics",
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "Data analytics screen in B&W."
+      },
+      {
+        "category": "case_study_marketing",
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "SEO/Marketing strategy session in B&W."
+      },
+      {
+        "category": "blog_cover",
+        "url": "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?auto=format&fit=crop&w=1600&q=80&sat=-100",
+        "description": "Editorial flatlay of workspace."
+      }
+    ]
+  },
+  "specific_instructions_to_main_agent": [
+    "Write ALL React component code in .js / .jsx format, NOT .tsx (No TypeScript).",
+    "Implement 'RAYBOTIX AER' as a text logo using Playfair Display with font-black.",
+    "Create the following routing pages: Home, About, Services, Case Studies, Blog, Contact, Get a Quote.",
+    "The 'Get a Quote' page should have a multi-step feel but purely frontend, formatting answers into a prefilled WhatsApp message and redirecting on submit.",
+    "Include a sticky navigation header and a floating WhatsApp action button on all pages.",
+    "Services to showcase: SEO, PPC, Social Media Marketing, Content Marketing, Email Marketing, Web Design & Development, Branding, AI Automation, Marketing Automation.",
+    "Contact Details to display: info@raybotixdigital.com, +91-9909100788, Shivalik Business Centre, A/5, Rajpath Rangoli Rd, Bodakdev, Ahmedabad, Gujarat 380059.",
+    "Add Social Links to Facebook, Instagram, LinkedIn in footer.",
+    "Blog and Case Studies are static. Hardcode 3-4 realistic marketing agency items for each.",
+    "All interactive elements MUST have data-testid attributes for testing.",
+    "Install and use 'lucide-react' for minimal, clean icons.",
+    "Use 'framer-motion' for smooth, high-end editorial-style reveal animations."
+  ]
+}
